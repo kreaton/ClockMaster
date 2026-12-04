@@ -69,6 +69,10 @@ and copy the contents of `bin/Publish/wwwroot` to any static web host.
 
 The app is set up to be served from a `clockmaster` sub-path: `<base href>` in [`wwwroot/index.html`](src/ClockMaster/wwwroot/index.html) is `clockmaster`. Change it if you host the app somewhere else, for example `/` for the site root.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
